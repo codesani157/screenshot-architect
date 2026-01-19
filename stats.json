@@ -1,0 +1,31 @@
+{
+    "total_processed": 102,
+    "files_by_app": {
+        "Edge": 8,
+        "Calculator": 2,
+        "System_Capture": 3,
+        "File Explorer": 3,
+        "Pro": 1,
+        "Clock": 6,
+        "General": 41,
+        "VSCode": 7,
+        "Screenshot": 8,
+        "File_Explorer": 3,
+        "Microsoft": 1,
+        "Copilot": 4,
+        "Settings": 3,
+        "Lenovo": 1,
+        "WhatsApp": 2,
+        "Notepad": 1,
+        "PowerShell": 2,
+        "Ollama": 1,
+        "Cursor": 2,
+        "Chrome": 3
+    },
+    "files_by_date": {
+        "2026-01-12": 17,
+        "2026-01-14": 18,
+        "2026-01-15": 67
+    },
+    "total_size_moved": 42223772
+}

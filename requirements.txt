@@ -1,0 +1,5 @@
+customtkinter>=5.0.0
+watchdog>=3.0.0
+Pillow>=10.0.0
+pygetwindow>=0.0.9; platform_system=="Windows"
+tkinterdnd2>=0.3.0

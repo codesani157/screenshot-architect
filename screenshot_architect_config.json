@@ -1,0 +1,15 @@
+{
+    "source_paths": [
+        "C:/Users/sani1/OneDrive/Pictures/Screenshots"
+    ],
+    "dest_path": "C:/ss",
+    "file_types": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".gif",
+        ".bmp"
+    ],
+    "duplicate_action": "rename",
+    "dry_run_mode": false
+}
